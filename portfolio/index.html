@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammad Hasan — AI/ML Engineer</title>
+<meta name="description" content="Mohammad Hasan — AI/ML Engineer building NLP, RAG, and autonomous agent systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="scroll-bar" id="scrollBar"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo">mohammad<span>@</span>hasan</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">~/about</a></li>
+      <li><a href="#skills">~/skills</a></li>
+      <li><a href="#coding">~/coding</a></li>
+      <li><a href="#projects">~/projects</a></li>
+      <li><a href="#experience">~/experience</a></li>
+      <li><a href="#education">~/education</a></li>
+      <li><a href="#contact">~/contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div>
+      <div class="hero-kicker">visitor@portfolio:~$ whoami<span class="cursor"></span></div>
+      <h1>Mohammad<br><span class="hl">Hasan.</span></h1>
+      <div class="role-tags">
+        <span>AI / ML Engineer</span>
+        <span>NLP &amp; Full-Stack</span>
+        <span>AI Agent Builder</span>
+      </div>
+      <p class="pitch">I build systems that turn language into action — moderation agents that read a community's chat, RAG pipelines that read a textbook, and dashboards that read a spreadsheet. B.Tech Computer Engineering @ Jamia Millia Islamia, Delhi.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary magnetic" href="#contact">Get in touch →</a>
+        <a class="btn btn-ghost magnetic" href="#projects">View projects</a>
+        <a class="btn btn-ghost magnetic" href="#coding">Coding profiles</a>
+      </div>
+    </div>
+
+    <div class="terminal" aria-label="Interactive terminal">
+      <div class="terminal-bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="terminal-title">agent_session — bash</span>
+      </div>
+      <div class="terminal-body" id="termBody">
+        <div class="line"><span class="prompt">$</span> <span class="out">./run_agent.sh --profile hasan</span></div>
+        <div id="typed-out"></div>
+      </div>
+      <div class="terminal-input-row">
+        <span class="prompt">$</span>
+        <input type="text" id="termInput" class="term-input" placeholder="type 'help' and press enter…" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="eyebrow">// about</div>
+    <h2 class="section-title">Not just notebooks — shipped systems.</h2>
+    <div class="about-grid reveal">
+      <div>
+        <p><strong>Currently</strong> building AI-powered products end to end — from a RAG pipeline over medical PDFs, to autonomous agents that moderate live Discord and Telegram communities. My focus sits where NLP, LLM tooling, and full-stack engineering meet: taking a model from "it runs" to "someone is using it right now."</p>
+        <p>Over one internship at <strong>MixOrg</strong>, I shipped moderation agents that automated 85% of repetitive content-review work and cut manual moderator load by 60% across active communities — while building the React/Flask dashboards the moderators actually watch every day.</p>
+        <p>Outside of client work, I compete: a peak LeetCode rating of <strong>1871</strong>, a 3-star CodeChef rank, and a top-2% finish in Google's Big Code competition keep the algorithmic fundamentals sharp underneath the AI layer.</p>
+      </div>
+      <div class="fact-list">
+        <div class="fact-row"><span>Location</span><span>Delhi, India</span></div>
+        <div class="fact-row"><span>Education</span><span>B.Tech CSE, JMI '27</span></div>
+        <div class="fact-row"><span>Focus</span><span>NLP · RAG · AI Agents</span></div>
+        <div class="fact-row"><span>Stack</span><span>Python · React · FastAPI</span></div>
+        <div class="fact-row"><span>Leadership</span><span>Tech Lead, IEEE JMI</span></div>
+        <div class="fact-row"><span>Certified</span><span>Azure AI Fundamentals</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="eyebrow">// skills</div>
+    <h2 class="section-title">Toolkit</h2>
+    <div class="skill-filter reveal" id="skillFilter">
+      <button class="filter-chip active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="lang">Languages</button>
+      <button class="filter-chip" data-filter="ai">AI / ML</button>
+      <button class="filter-chip" data-filter="tools">Dev Tools</button>
+      <button class="filter-chip" data-filter="cs">Core CS</button>
+    </div>
+    <div class="skill-groups reveal">
+      <div class="skill-card" data-group="lang">
+        <h3>Languages</h3>
+        <div class="chip-row">
+          <span class="chip">Python</span><span class="chip">C++</span><span class="chip">HTML/CSS</span><span class="chip">React.js</span>
+        </div>
+      </div>
+      <div class="skill-card" data-group="ai">
+        <h3>AI / ML &amp; Frameworks</h3>
+        <div class="chip-row">
+          <span class="chip">RAG</span><span class="chip">LLMs</span><span class="chip">AI Agents</span><span class="chip">NLP</span><span class="chip">Deep Learning</span><span class="chip">FastAPI</span><span class="chip">Next.js</span>
+        </div>
+      </div>
+      <div class="skill-card" data-group="tools">
+        <h3>Developer Tools</h3>
+        <div class="chip-row">
+          <span class="chip">VS Code</span><span class="chip">Postman</span><span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Vercel</span><span class="chip">Render</span><span class="chip">Hostinger</span><span class="chip">GitHub</span>
+        </div>
+      </div>
+      <div class="skill-card" data-group="cs">
+        <h3>Core CS</h3>
+        <div class="chip-row">
+          <span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">DBMS</span><span class="chip">OOPS</span><span class="chip">Operating Systems</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CODING PROFILES -->
+  <section id="coding">
+    <div class="eyebrow">// coding profiles</div>
+    <h2 class="section-title">Competitive programming record</h2>
+    <div class="coding-grid reveal">
+      <div class="code-card tilt">
+        <span class="badge">Knight</span>
+        <div class="plat">LeetCode</div>
+        <div class="stat" data-count="1871">0</div>
+        <div class="meta">Peak rating · Top 6% globally</div>
+      </div>
+      <div class="code-card tilt">
+        <div class="plat">CodeChef</div>
+        <div class="stat amber">★★★</div>
+        <div class="meta">3-star · max rating <span data-count="1652">0</span></div>
+      </div>
+      <div class="code-card tilt">
+        <div class="plat">GeeksforGeeks</div>
+        <div class="stat" data-count="500" data-suffix="+">0</div>
+        <div class="meta">Coding score</div>
+      </div>
+      <div class="code-card tilt">
+        <div class="plat">HackerRank</div>
+        <div class="stat amber">★★★★★</div>
+        <div class="meta">5-star Problem Solving badge</div>
+      </div>
+      <div class="code-card tilt">
+        <span class="badge">Top 2%</span>
+        <div class="plat">Google Big Code</div>
+        <div class="stat" data-count="1500" data-suffix=" / 83k+">0</div>
+        <div class="meta">Ranked among 83,000+ participants</div>
+      </div>
+      <div class="code-card tilt">
+        <div class="plat">Microsoft Certified</div>
+        <div class="stat" style="font-size:19px;">Azure AI Fundamentals</div>
+        <div class="meta">Cloud &amp; applied AI certification</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="eyebrow">// projects</div>
+    <h2 class="section-title">Selected builds</h2>
+    <div class="reveal">
+      <div class="project tilt">
+        <div><div class="project-num">01</div></div>
+        <div>
+          <div class="project-name">Medigyaan-AI</div>
+          <ul class="project-desc">
+            <li>AI-powered medical chatbot delivering accurate semantic search over medical textbooks using Groq API and Hugging Face Transformers.</li>
+            <li>Pipeline that extracts text from medical PDFs, embeds it, and stores it in Pinecone for fast, relevant retrieval.</li>
+            <li>Retrieval-Augmented Generation architecture combining Hugging Face Transformers and Pinecone for high-quality, grounded answers.</li>
+          </ul>
+          <div class="tech-row">
+            <span>RAG</span><span>LLM</span><span>Pinecone</span><span>FastAPI</span><span>Vercel</span><span>Render</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project tilt">
+        <div><div class="project-num">02</div></div>
+        <div>
+          <div class="project-name">Discord Role Management Agent</div>
+          <ul class="project-desc">
+            <li>Centralized role manager with a natural-language command interface — e.g. "Make users with 50+ messages moderators."</li>
+            <li>Backend that parses intent, evaluates community metrics like message count and sentiment, and updates roles automatically via Discord.js.</li>
+          </ul>
+          <div class="tech-row">
+            <span>Discord API</span><span>Node.js</span><span>llama3-70b-8192</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project tilt">
+        <div><div class="project-num">03</div></div>
+        <div>
+          <div class="project-name">Visualizer.ai</div>
+          <ul class="project-desc">
+            <li>Full-stack analytics platform that turns CSV or database data into interactive Plotly dashboards, with automated preprocessing and ARIMA-based forecasting.</li>
+            <li>Prompt-to-visualization engine — natural-language commands generate and update charts in real time, no code required.</li>
+            <li>NLP-driven SQL automation using Gemini and a MongoDB RAG pipeline to turn prompts into high-confidence SQL queries.</li>
+          </ul>
+          <div class="tech-row">
+            <span>React + Vite</span><span>FastAPI</span><span>Pandas</span><span>llama3-70b-8192</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="eyebrow">// experience</div>
+    <h2 class="section-title">Where I've worked</h2>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-role">AI &amp; Full-Stack Developer</div>
+        <div class="tl-org">MixOrg · Remote</div>
+        <div class="tl-date">May 2025 – August 2025</div>
+        <ul>
+          <li>Built and deployed AI-powered content moderation agents that automated 85% of repetitive tasks — spam filtering, toxicity detection, rule enforcement — cutting manual moderator workload by 60% across Discord and Telegram communities.</li>
+          <li>Engineered full-stack systems (Flask backend, React.js frontend) powering real-time dashboards used by 200+ community managers.</li>
+          <li>Designed NLP pipelines for policy enforcement, sentiment analysis, and chat summarization, lifting admin efficiency 40% and letting growth managers scale to 1,000+ users per group without extra headcount.</li>
+          <li>Built autonomous agents processing 1,000+ natural-language commands monthly, automating 90% of moderation tasks and cutting user churn by 25%.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-role">Tech Lead</div>
+        <div class="tl-org">IEEE JMI</div>
+        <div class="tl-date">2023 – Present</div>
+        <ul>
+          <li>Lead the society's technical initiatives, creating visual assets and managing digital presence to boost outreach and visibility.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="eyebrow">// education</div>
+    <h2 class="section-title">Academic background</h2>
+    <div class="edu-card reveal">
+      <div>
+        <div class="school">Jamia Millia Islamia</div>
+        <div class="degree">B.Tech, Computer Engineering — Delhi, India</div>
+      </div>
+      <div class="date">2023 – 2027</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="eyebrow">// contact</div>
+    <div class="contact-panel reveal">
+      <h2>Building something with language or agents? Let's talk.</h2>
+      <p>Open to internships, freelance builds, and collaborations in NLP, RAG, and AI agent systems.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary magnetic" href="mailto:hasanmohammad2445@gmail.com">Email me →</a>
+        <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/hasan2445" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost magnetic" href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost magnetic" href="tel:+919555830239">+91 95558 30239</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Mohammad Hasan. Built with HTML, CSS &amp; JS.</span>
+    <span><a href="mailto:hasanmohammad2445@gmail.com">hasanmohammad2445@gmail.com</a> · Delhi, India</span>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
